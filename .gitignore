@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-local training data and archives
+/yolo v5/MaskDataSet/
+/yolo v5/口罩数据集/
+/yolo v5/*.rar
+/yolo v5/*.zip
+/yolo v5/convert_road_to_yolo.py
+**/.taste-skill/
