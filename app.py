@@ -12,15 +12,8 @@ app = Flask(__name__)
 # 修改为你的 YOLOv5 源码目录
 YOLOV5_DIR = Path(__file__).resolve().parent
 
-# 修改为你训练得到的 best.pt 实际位置
-WEIGHTS = (
-    YOLOV5_DIR
-    / "runs"
-    / "train"
-    / "road_yolov5s2"
-    / "weights"
-    / "best.pt"
-)
+# 仓库内置的道路检测权重
+WEIGHTS = YOLOV5_DIR / "weights" / "best.pt"
 
 if not WEIGHTS.exists():
     raise FileNotFoundError(f"找不到模型文件：{WEIGHTS}")
